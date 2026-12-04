@@ -41,4 +41,4 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
 - `main.py` — the entrypoint: copies `entry.png` to the output dir.
 - `entry.png` — the image: the world's news of 4 December 2026.
 - `tools/make_image.py` — the build-time script that draws the image.
-- `LICENSE` — MIT.
+- `LICENSE` — MIT (`SPDX-License-Identifier: MIT`).
